@@ -315,3 +315,33 @@ window.addEventListener("scroll", () => {
 window.addEventListener("resize", updateNavigation);
 renderMenu("breakfast");
 updateNavigation();
+
+// Page through each longer reading without moving the order.
+document.querySelectorAll("[data-reading-carousel]").forEach((reading) => {
+  const pages = [...reading.querySelectorAll(".reading-page")];
+  const controls = document.createElement("div");
+  controls.className = "reading-controls";
+  controls.innerHTML = `
+    <button type="button" aria-label="Previous section">←</button>
+    <span role="status"></span>
+    <button type="button" aria-label="Next section">→</button>
+  `;
+  reading.prepend(controls);
+
+  const previous = controls.firstElementChild;
+  const status = controls.querySelector("span");
+  const next = controls.lastElementChild;
+  let current = 0;
+
+  function showPage(index) {
+    current = (index + pages.length) % pages.length;
+    pages.forEach((page, position) => {
+      page.hidden = position !== current;
+    });
+    status.textContent = `${current + 1} / ${pages.length}`;
+  }
+
+  previous.addEventListener("click", () => showPage(current - 1));
+  next.addEventListener("click", () => showPage(current + 1));
+  showPage(0);
+});
