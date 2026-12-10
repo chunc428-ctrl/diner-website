@@ -9,9 +9,9 @@
       content="Come in, find a seat, and order your usual. An interactive Hong Kong cha chaan teng by Carina Chung."
     >
     <title>茶餐廳 — Hong Kong Diner</title>
-    <link rel="icon" href="assets/favicon.svg?v=tea" type="image/svg+xml">
-    <link rel="stylesheet" href="style.css?v=reading-type">
-    <script src="script.js?v=reading-arrows" defer></script>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+    
   </head>
 
   <body>
@@ -91,10 +91,21 @@
         </div>
       </details>
       <!-- SIT: the table choice is used on the order slip and receipt. -->
+      <aside class="house-notice" aria-labelledby="house-rules-title">
+        <h2 id="house-rules-title"><span lang="zh-Hant">告示</span><small>House Rules</small></h2>
+        <ul>
+          <li><span lang="zh-Hant">嚴禁吸煙</span><span>No smoking</span></li>
+          <li><span lang="zh-Hant">請勿攜帶外來食物及飲品</span><span>No outside food or drinks</span></li>
+          <li><span lang="zh-Hant">現金或八達通</span><span>Pay with cash or Octopus</span></li>
+          <li><span lang="zh-Hant">最低消費 $50</span><span>Minimum charge HK$50</span></li>
+          <li><span lang="zh-Hant">繁忙時段需要搭枱</span><span>You may need to share a table during peak hours</span></li>
+          <li><span lang="zh-Hant">本店廁所只供顧客使用</span><span>Toilet for customers only</span></li>
+        </ul>
+      </aside>
+
       <section class="sit-section stage" id="sit" aria-labelledby="sit-title">
         <div class="section-heading">
           <div>
-            <span class="section-character" lang="zh-Hant">座</span>
             <h2 id="sit-title">TAKE A SEAT</h2>
           </div>
           <p lang="zh-Hant">
@@ -278,7 +289,6 @@
       <section class="eat-section stage" id="eat" aria-labelledby="eat-title">
         <div class="section-heading">
           <div>
-            <span class="section-character" lang="zh-Hant">食</span>
             <h2 id="eat-title">趁熱食。<span>EAT WHILE IT’S HOT.</span></h2>
           </div>
           <p id="kitchen-status" role="status">The kitchen is waiting for your order.</p>
@@ -300,7 +310,7 @@
               </div>
               <div id="served-dishes" class="served-dishes">
                 <div class="table-empty">
-                  <img src="assets/cup.webp" alt="A familiar Black and White milk tea cup" loading="lazy">
+                  <img src="assets/milk-tea-cup.webp" alt="A familiar Black and White milk tea cup" loading="lazy">
                   <p lang="zh-Hant">食啲咩好？</p>
                   <p>Your table is ready. Your order is next.</p>
                   <a href="#order" class="text-link">OPEN THE MENU</a>
@@ -346,7 +356,7 @@
             <div class="receipt" id="receipt">
               <div class="receipt-title">
                 <span lang="zh-Hant">茶餐廳</span>
-                <b>CHA CHAAN TENG</b>
+                <b>HONG KONG DINER</b>
               </div>
               <div class="slip-meta">
                 <span>
@@ -372,34 +382,34 @@
             <button id="restart" class="restart-button">再嚟過 · COME BACK AGAIN</button>
           </div>
         </div>
+        <details class="book-reading">
+          <summary>Paying at the Counter</summary>
+          <div class="reading-copy">
+            <p>At many traditional cha chaan tengs, payment takes place at a cashier near the entrance rather than at the table. Once the meal is finished, customers collect their order slip or bill and bring it to the counter.</p>
+            <p>The order slip may contain handwritten abbreviations, numbers, or prices recorded by the waiter. Its purpose is practical, allowing the cashier to identify the items ordered and calculate the total.</p>
+            <p>Payment is usually straightforward. Customers present the slip, pay the amount owed, and leave. Cash has historically been common, although many modern establishments also accept electronic payment methods.</p>
+            <p>Tipping is not generally expected in the same way it is in countries such as the United States. Some restaurants may include a service charge, while others simply collect the amount displayed on the bill.</p>
+            <p>The payment process reflects the same efficiency present throughout the dining experience. Instead of waiting for a waiter to return to the table, customers complete the transaction at a dedicated counter.</p>
+          </div>
+        </details>
         <footer class="site-footer">
           <span lang="zh-Hant">下次見。</span>
           <p>SEE YOU NEXT TIME.</p>
-          <small>茶餐廳  CHA CHAAN TENG</small><a href="#enter">BACK TO THE ENTRANCE</a>
-        </footer>
-      </section>
-
-      <details class="book-reading">
-        <summary>Paying at the Counter</summary>
-        <div class="reading-copy">
-          <p>At many traditional cha chaan tengs, payment takes place at a cashier near the entrance rather than at the table. Once the meal is finished, customers collect their order slip or bill and bring it to the counter.</p>
-          <p>The order slip may contain handwritten abbreviations, numbers, or prices recorded by the waiter. Its purpose is practical, allowing the cashier to identify the items ordered and calculate the total.</p>
-          <p>Payment is usually straightforward. Customers present the slip, pay the amount owed, and leave. Cash has historically been common, although many modern establishments also accept electronic payment methods.</p>
-          <p>Tipping is not generally expected in the same way it is in countries such as the United States. Some restaurants may include a service charge, while others simply collect the amount displayed on the bill.</p>
-          <p>The payment process reflects the same efficiency present throughout the dining experience. Instead of waiting for a waiter to return to the table, customers complete the transaction at a dedicated counter.</p>
-        </div>
-      </details>
-
-      <footer class="web-colophon" aria-labelledby="colophon-title">
-        <h2 id="colophon-title">Colophon</h2>
+          <small>茶餐廳  HONG KONG DINER</small><a href="#enter">BACK TO THE ENTRANCE</a>
+          <section class="web-colophon" aria-label="Publication credits">
         <p>Designed, edited, and published by Carina Chung.</p>
         <p>Parsons School of Design, The New School<br>
           BFA Communication Design · Core 3 Design Studio · Fall 2026</p>
         <p>Digital companion to <cite>Hong Kong Diner</cite>. The five stories are adapted from the print edition.</p>
         <p>© 2026 Carina Chung. Third-party imagery belongs to its respective copyright holders.</p>
-      </footer>
+      </section>
+        </footer>
+      </section>
+
+
     </main>
     <div class="toast" id="toast" role="status" aria-live="polite">
     </div>
-  </body>
+  <script src="script.js"></script>
+</body>
 </html>

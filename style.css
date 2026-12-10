@@ -1508,14 +1508,13 @@ main {
 }
 
 .web-colophon {
-  background: white;
-  color: var(--dark);
-  border-top: 2px solid var(--green);
+  background: transparent;
+  color: var(--red);
   padding: clamp(1.25rem, 4vw, 3rem);
 }
 
 .web-colophon h2 {
-  color: var(--green);
+  color: var(--red);
   font: 1.375rem/1.2 var(--display);
 }
 
@@ -1556,4 +1555,75 @@ main {
   .reading-copy p {
     text-align: left;
   }
+}
+
+
+
+#leave > .book-reading {
+  margin-bottom: 0;
+}
+
+.site-footer {
+  background: white;
+}
+
+.site-footer .web-colophon {
+  margin: clamp(3rem, 7vw, 5rem) auto 0;
+  padding: 0;
+}
+
+.site-footer .web-colophon p {
+  margin-inline: auto;
+  font-family: inherit;
+  font-size: .9rem;
+  font-weight: normal;
+}
+
+.house-notice {
+  max-width: 44rem;
+  margin: 0 auto clamp(2.5rem, 6vw, 5rem);
+  border: 2px solid var(--green);
+  outline: 2px solid var(--green);
+  outline-offset: -8px;
+  padding: clamp(1.5rem, 5vw, 3.2rem);
+  background: white;
+  color: var(--red);
+  text-align: center;
+}
+
+.house-notice h2 > span {
+  display: inline-block;
+  font: 400 clamp(2rem, 5vw, 3rem)/1.25 Zansyu, var(--han);
+  font-synthesis: none;
+  border-bottom: 1px solid currentColor;
+}
+
+.house-notice h2 > small {
+  display: block;
+  margin-top: .4rem;
+  font-size: .9rem;
+}
+
+.house-notice ul {
+  display: grid;
+  gap: clamp(1rem, 3vw, 1.75rem);
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0 0;
+}
+
+.house-notice li > span {
+  display: block;
+  line-height: 1.4;
+}
+
+.house-notice li > span[lang] {
+  font-size: clamp(1.05rem, 3vw, 1.4rem);
+}
+
+.english-title,
+.wordmark small {
+  font-family: Zansyu, var(--display);
+  font-weight: 400;
+  font-synthesis: none;
 }
